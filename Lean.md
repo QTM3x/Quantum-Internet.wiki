@@ -1,0 +1,1 @@
+[Lean](https://leanprover.github.io/) is an interactive theorem prover.
