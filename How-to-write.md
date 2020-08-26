@@ -1,0 +1,1 @@
+Excellent [tips](https://jmlr.csail.mit.edu/reviewing-papers/knuth_mathematical_writing.pdf) by Donald Knuth.
