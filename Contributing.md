@@ -1,1 +1,1 @@
-We have a goal that we need to reach. Please do what you can to help us get there as soon as possible.
+We have a goal that we need to reach. Please do what you can to help us get there as soon as possible. This includes speaking up when you think something is being done in a stupid way.
