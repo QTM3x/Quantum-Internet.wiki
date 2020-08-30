@@ -1,1 +1,1 @@
-.
+Videos can be a great way to explain your ideas; see [3Blue1Brown](https://www.youtube.com/channel/UCYO_jab_esuFRV4b17AJtAw) for example. So it might be good to learn how to make them.
