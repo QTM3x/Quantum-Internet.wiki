@@ -2,4 +2,8 @@
 
 Installation instructions [here](https://leanprover-community.github.io/get_started.html).
 
-A fun beginner's tutorial can be found [here](http://wwwf.imperial.ac.uk/~buzzard/xena/natural_number_game/). It's about proving theorems for the natural numbers.
+If you've installed Lean and you want to run this repository, clone the repository, open in VSCode, and run `leanproject up` in a terminal to install [mathlib](https://leanprover-community.github.io/mathlib_docs/) and other dependencies.
+
+One of the dependencies is a repository containing tutorials on how to use Lean. Some of the tutorials are written for the Quantum-Internet repository specifically, but some tutorials are also more general.
+
+An additional fun beginner's tutorial can be found [here](http://wwwf.imperial.ac.uk/~buzzard/xena/natural_number_game/). It's about proving theorems for the natural numbers.
